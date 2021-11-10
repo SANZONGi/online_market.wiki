@@ -1,1 +1,1 @@
-![](https://github.com/SANZONGi/online_market/blob/dev/src/main/resources/ERDDiagram1.jpg)
+![](https://github.com/SANZONGi/online_market/blob/dev/src/main/resources/ERDDiagram.jpg)
